@@ -1,0 +1,11 @@
+[
+  {
+    "id": "game-1",
+    "titleTR": "Matematik Bulmacası",
+    "titleEN": "Math Puzzle",
+    "descriptionTR": "Matematiksel problemleri çözerek puan kazanın.",
+    "descriptionEN": "Solve mathematical problems to earn points.",
+    "url": "https://google.com",
+    "thumbnail": "/images/games/game-1.jpg"
+  }
+]

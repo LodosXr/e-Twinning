@@ -1,0 +1,81 @@
+{
+  "nav": {
+    "home": "Ana Sayfa",
+    "weeks": "Haftalar",
+    "games": "Oyunlar",
+    "gallery": "Sergi",
+    "about": "Hakkında",
+    "contact": "İletişim"
+  },
+  "hero": {
+    "eyebrow": "eTwinning Projesi 2026-2027",
+    "title": "Sihrin Ardındaki Matematik",
+    "subtitle": "Modern teknolojinin matematiksel temellerini keşfedin. 9 haftalık uluslararası bir öğrenci projesi.",
+    "cta_primary": "Projeyi Keşfet",
+    "cta_secondary": "Galeriye Git"
+  },
+  "common": {
+    "learn_more": "Daha Fazla Bilgi",
+    "view_all": "Tümünü Gör",
+    "back": "Geri",
+    "next": "Sonraki",
+    "previous": "Önceki",
+    "close": "Kapat"
+  },
+  "footer": {
+    "copyright": "© 2026-2027 Math Behind the Magic. Tüm hakları saklıdır.",
+    "legal": "Yasal",
+    "privacy": "Gizlilik Politikası",
+    "accessibility": "Erişilebilirlik",
+    "credits": "Künye"
+  },
+  "weeks": {
+    "title": "Haftalar",
+    "description": "Haftalık çalışmalarımızı keşfedin.",
+    "week": "Hafta",
+    "date": "Tarih",
+    "learnedBy": "Katılımcılar",
+    "photoCount": "Fotoğraf",
+    "viewDetail": "Hafta Detayı",
+    "backToWeeks": "Haftalara Dön"
+  },
+  "games": {
+    "title": "Oyunlar",
+    "description": "Matematik temelli oyunları keşfedin ve oynamaya başlayın.",
+    "play": "Oyna",
+    "externalLink": "Harici Bağlantı"
+  },
+  "gallery": {
+    "title": "Sergi",
+    "description": "Proje fotoğraflarımızı inceleyin.",
+    "filterAll": "Tümü",
+    "filterWeek": "Hafta {week}",
+    "noPhotos": "Bu haftaya ait fotoğraf bulunamadı."
+  },
+  "about": {
+    "title": "Hakkında",
+    "overviewTitle": "Proje Hakkında",
+    "overview": "Math Behind the Magic (Sihrin Ardındaki Matematik), modern teknolojinin matematiksel temellerini keşfedene 9 haftalık bir uluslararası eTwinning öğrenci projesidir. Öğrenciler, matematiksel kavramları gerçek hayattan uygulamalarla birleştirerek kriptoloji, yapay zeka ve graf teorisi gibi alanları keşfederler.",
+    "whatWeWillDoTitle": "Ne Yapacağız",
+    "cryptology": "Kriptoloji: Şifreleme ve güvenli iletişim",
+    "ai": "Yapay Zeka: Makine öğrenimi ve akıllı sistemler",
+    "graphTheory": "Graf Teorisi: Ağlar ve bağlantı problemleri",
+    "numberTheory": "Sayı Teorisi: Asal sayılar ve modüler aritmetik",
+    "partnerSchoolsTitle": "Partner Okullar",
+    "partner1": "Türkiye – 19 Mayıs Anadolu Lisesi",
+    "partner2": "Türkiye – Kocaeli Fen Lisesi",
+    "partner3": "Fransa – Lycée Louis Armand - Mulhouse",
+    "partner4": "İtalya – Gian Vincenzo Gravina High School"
+  },
+  "contact": {
+    "title": "İletişim",
+    "description": "Proje hakkında sorularınız için bize ulaşın.",
+    "phone": "Telefon: +0224 271 51 52",
+    "email": "E-posta: https://bursacinaranadolulisesi.meb.k12.tr",
+    "formName": "İsim Soyisim",
+    "formEmail": "E-posta Adresi",
+    "formMessage": "Mesajınız",
+    "formSubmit": "Gönder",
+    "successMessage": "Mesajınız başarıyla gönderildi. Teşekkür ederiz!"
+  }
+}

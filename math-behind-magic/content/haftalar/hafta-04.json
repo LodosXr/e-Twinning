@@ -1,0 +1,26 @@
+{
+  "week": 4,
+  "phase": 3,
+  "dateTR": "Ocak 2025",
+  "dateEN": "January 2025",
+  "titleTR": "Kriptoloji ve Şifreleme",
+  "titleEN": "Cryptology and Encryption",
+  "summaryTR": "Öğrenciler, tarihsel şifreleme yöntemlerini (Şifre, Vigenère, RSA) öğrensti. Kendi şifreli mesajlarını yazdı ve çözmeyi denedi.",
+  "summaryEN": "Students learned historical encryption methods (Caesar, Vigenère, RSA). They wrote their own encrypted messages and tried to decode them.",
+  "learnedTR": "Şifreleme, şifre çözme, Vigenère şifresi, RSA, anahtar şifreleme",
+  "learnedEN": "Encryption, decryption, Vigenère cipher, RSA, key cryptography",
+  "learnedBy": "Tüm partner okullar",
+  "photoCount": 9,
+  "products": [
+    {
+      "labelTR": "Şifreli Mesajlar",
+      "labelEN": "Encrypted Messages",
+      "url": "#"
+    },
+    {
+      "labelTR": "Kriptoloji Rehberi",
+      "labelEN": "Cryptology Guide",
+      "url": "#"
+    }
+  ]
+}

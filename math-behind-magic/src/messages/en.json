@@ -1,0 +1,81 @@
+{
+  "nav": {
+    "home": "Home",
+    "weeks": "Weeks",
+    "games": "Games",
+    "gallery": "Gallery",
+    "about": "About",
+    "contact": "Contact"
+  },
+  "hero": {
+    "eyebrow": "eTwinning Project 2026-2027",
+    "title": "Math Behind the Magic",
+    "subtitle": "Discover the mathematical foundations of modern technology. A 9-week international student project.",
+    "cta_primary": "Explore Project",
+    "cta_secondary": "Go to Gallery"
+  },
+  "common": {
+    "learn_more": "Learn More",
+    "view_all": "View All",
+    "back": "Back",
+    "next": "Next",
+    "previous": "Previous",
+    "close": "Close"
+  },
+  "footer": {
+    "copyright": "© 2026-2027 Math Behind the Magic. All rights reserved.",
+    "legal": "Legal",
+    "privacy": "Privacy Policy",
+    "accessibility": "Accessibility",
+    "credits": "Credits"
+  },
+  "weeks": {
+    "title": "Weeks",
+    "description": "Explore our weekly activities.",
+    "week": "Week",
+    "date": "Date",
+    "learnedBy": "Participants",
+    "photoCount": "Photos",
+    "viewDetail": "Week Detail",
+    "backToWeeks": "Back to Weeks"
+  },
+  "games": {
+    "title": "Games",
+    "description": "Explore math-themed games and start playing.",
+    "play": "Play",
+    "externalLink": "External Link"
+  },
+  "gallery": {
+    "title": "Gallery",
+    "description": "Browse our project photos.",
+    "filterAll": "All",
+    "filterWeek": "Week {week}",
+    "noPhotos": "No photos found for this week."
+  },
+  "about": {
+    "title": "About",
+    "overviewTitle": "About the Project",
+    "overview": "Math Behind the Magic is a 9-week international eTwinning student project that explores the mathematical foundations of modern technology. Students connect mathematical concepts with real-world applications, discovering fields such as cryptology, artificial intelligence, and graph theory.",
+    "whatWeWillDoTitle": "What We Will Do",
+    "cryptology": "Cryptology: Encryption and secure communication",
+    "ai": "Artificial Intelligence: Machine learning and intelligent systems",
+    "graphTheory": "Graph Theory: Networks and connectivity problems",
+    "numberTheory": "Number Theory: Prime numbers and modular arithmetic",
+    "partnerSchoolsTitle": "Partner Schools",
+    "partner1": "Turkey – 19 May Anatolian High School",
+    "partner2": "Turkey – Kocaeli Science High School",
+    "partner3": "France – Lycée Louis Armand - Mulhouse",
+    "partner4": "Italy – Gian Vincenzo Gravina High School"
+  },
+  "contact": {
+    "title": "Contact",
+    "description": "Reach out to us with any questions about the project.",
+    "phone": "Phone: +0224 271 51 52",
+    "email": "Email: https://bursacinaranadolulisesi.meb.k12.tr",
+    "formName": "Name Surname",
+    "formEmail": "Email Address",
+    "formMessage": "Your Message",
+    "formSubmit": "Submit",
+    "successMessage": "Your message has been sent successfully. Thank you!"
+  }
+}

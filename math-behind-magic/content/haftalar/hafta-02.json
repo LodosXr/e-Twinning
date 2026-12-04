@@ -1,0 +1,26 @@
+{
+  "week": 2,
+  "phase": 1,
+  "dateTR": "Kasım 2024",
+  "dateEN": "November 2024",
+  "titleTR": "Matematik ve Teknoloji Tarihi",
+  "titleEN": "History of Mathematics and Technology",
+  "summaryTR": "Matematiksel keşiflerin zaman çizelgesini oluşturduk ve teknoloji gelişimini inceledik.",
+  "summaryEN": "We created a timeline of mathematical discoveries and examined technology evolution.",
+  "learnedTR": "Matematik tarihi, araştırma becerileri, işbirlikli çalışma",
+  "learnedEN": "History of mathematics, research skills, collaborative work",
+  "learnedBy": "Tüm partner okullar",
+  "photoCount": 12,
+  "products": [
+    {
+      "labelTR": "Zaman Çizelgesi",
+      "labelEN": "Timeline",
+      "url": "#"
+    },
+    {
+      "labelTR": "Araştırma Sunumları",
+      "labelEN": "Research Presentations",
+      "url": "#"
+    }
+  ]
+}

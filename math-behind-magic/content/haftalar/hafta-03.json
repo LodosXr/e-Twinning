@@ -1,0 +1,26 @@
+{
+  "week": 3,
+  "phase": 2,
+  "dateTR": "Aralık 2024",
+  "dateEN": "December 2024",
+  "titleTR": "Algoritmaların Mantığı",
+  "titleEN": "Logic of Algorithms",
+  "summaryTR": "Basit algoritmalar tasarladık ve bunları günlük hayattaki örneklerle ilişkilendirdik.",
+  "summaryEN": "We designed simple algorithms and connected them with real-life examples.",
+  "learnedTR": "Algoritmik düşünme, problem çözme, mantıksal akış",
+  "learnedEN": "Algorithmic thinking, problem solving, logical flow",
+  "learnedBy": "Tüm partner okullar",
+  "photoCount": 10,
+  "products": [
+    {
+      "labelTR": "Algoritma Şemaları",
+      "labelEN": "Algorithm Diagrams",
+      "url": "#"
+    },
+    {
+      "labelTR": "Oyun Tasarımları",
+      "labelEN": "Game Designs",
+      "url": "#"
+    }
+  ]
+}
