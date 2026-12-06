@@ -38,7 +38,7 @@ export default async function WeeksPage({
             {WEEKS.map((week) => (
               <Link
                 key={week.week}
-                href={`/haftalar/hafta-${week.week}`}
+                href={`/haftalar/hafta-${String(week.week).padStart(2, '0')}`}
                 className="block"
               >
                 <div className="bg-white rounded-2xl p-6 shadow-sm hover:shadow-md transition-shadow group">
