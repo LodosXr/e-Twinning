@@ -21,6 +21,15 @@
       "labelTR": "Oyun Tasarımları",
       "labelEN": "Game Designs",
       "url": "#"
+    },
+    {
+      "labelTR": "Bursa Çınar Oyunu",
+      "labelEN": "Bursa Çınar Game",
+      "url": "https://secret-word-relay-tan.vercel.app/bursa-cinar-1"
     }
+  ],
+  "galleryImages": [
+    "/images/haftalar/hafta-03/01.jpeg",
+    "/images/haftalar/hafta-03/02.jpeg"
   ]
 }
