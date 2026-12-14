@@ -7,6 +7,9 @@
   "titleEN": "Cryptology Workshop",
   "summaryTR": "Sezar Şifreleme Yöntemi'nin mantığının ve modüler aritmetik konusunun öğrenilmesi. Her okulun kendi dilinde şifrelenmiş bir bulmaca hazırlayarak TwinSpace platformunda paylaşması; ortak okulun bu şifreyi çözerek çözümünü ve geri bildirimlerini paylaşması.",
   "summaryEN": "Learning the logic of the Caesar Cipher and modular arithmetic. Each school prepares an encrypted puzzle in its own language and posts it on TwinSpace; the partner school decodes it and shares its solution and feedback.",
+  "gameLink": "https://secret-word-relay-tan.vercel.app/bursa-cinar-1",
+  "gameLinkLabelTR": "Bursa Çınar Oyununu Oyna",
+  "gameLinkLabelEN": "Play Bursa Çınar Game",
   "learnedTR": "Algoritmik düşünme, problem çözme, mantıksal akış",
   "learnedEN": "Algorithmic thinking, problem solving, logical flow",
   "learnedBy": "Tüm partner okullar",
@@ -21,11 +24,6 @@
       "labelTR": "Oyun Tasarımları",
       "labelEN": "Game Designs",
       "url": "#"
-    },
-    {
-      "labelTR": "Bursa Çınar Oyunu",
-      "labelEN": "Bursa Çınar Game",
-      "url": "https://secret-word-relay-tan.vercel.app/bursa-cinar-1"
     }
   ],
   "galleryImages": [
